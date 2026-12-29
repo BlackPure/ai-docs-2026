@@ -1,0 +1,10 @@
+﻿{
+  "name": "ai-docs-2026",
+  "displayName": "AI API Docs 2026 — Актуальные API LLM-провайдеров",
+  "version": "1.0.0",
+  "description": "Справочник актуальных API, моделей, эндпоинтов, параметров reasoning/thinking и тарифов (DeepSeek V4.1, OpenAI GPT-6, Claude 5.5/5.2, Gemini 4/3.8, Grok 4.7, Qwen 4, Mistral 4, Llama 4, Kimi K3.1, GLM 5.4).",
+  "author": {
+    "name": "BlackPure"
+  },
+  "repository": "https://github.com/BlackPure/ai-docs-2026"
+}

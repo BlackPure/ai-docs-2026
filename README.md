@@ -1,0 +1,15 @@
+﻿# AI API Docs 2026 (`ai-docs-2026`)
+
+Плагин Antigravity с актуальным справочником официальных API LLM-провайдеров (декабрь 2026): DeepSeek V4.1, OpenAI GPT-6, Anthropic Claude 5.5/5.2, Google Gemini 4/3.8, xAI Grok 4.7, Alibaba Qwen 3.8/4, Mistral 4/OCR/Voxtral, Meta Llama 4, Moonshot Kimi K3.1, Zhipu GLM 5.4.
+
+## Установка (Windows PowerShell)
+
+```powershell
+git clone https://github.com/BlackPure/ai-docs-2026.git "$env:USERPROFILE\.gemini\config\plugins\ai-docs-2026"
+```
+
+## Установка (Linux / macOS)
+
+```bash
+git clone https://github.com/BlackPure/ai-docs-2026.git ~/.gemini/config/plugins/ai-docs-2026
+```
